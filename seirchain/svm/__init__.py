@@ -9,6 +9,7 @@ from .sharding import TriadSharding, TwoPhaseCommit
 from .execution import TransactionalMemory, GasCalculator, ParallelExecutor
 from .security import SecureExecutionEnvironment, ReentrancyGuard, SafeMath
 from .execution.parallel import ParallelExecutor
+from .tokenomics import WACTokenLedger, SimpleDSASigner, DSASignature
 
 __all__ = [
     'TriadSharding',
@@ -18,7 +19,10 @@ __all__ = [
     'SecureExecutionEnvironment',
     'ReentrancyGuard',
     'SafeMath',
-    'ParallelExecutor'
+    'ParallelExecutor',
+    'WACTokenLedger',
+    'SimpleDSASigner',
+    'DSASignature'
 ]
 
 # Export main SVM components
